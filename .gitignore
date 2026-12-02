@@ -1,0 +1,13 @@
+target/
+data/
+.tools/
+iniciar-api.bat
+docs/*.docx
+docs/*.pdf
+*.log
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/

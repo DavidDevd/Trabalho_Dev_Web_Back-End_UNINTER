@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1240" viewBox="0 0 980 1240" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#000" stroke-width="1.4"/></marker></defs>
+<rect width="980" height="1240" fill="#fff"/>
+<rect x="280" y="40" width="670" height="1172" fill="#fafafa" stroke="#000" stroke-width="1.6"/>
+<text x="615.0" y="70" text-anchor="middle" font-size="19" font-weight="bold">Sistema: API REST – Baozi Store</text>
+<rect x="298" y="96" width="634" height="320" rx="8" fill="none" stroke="#9a9a9a" stroke-dasharray="5,4"/>
+<text x="310" y="116" font-size="13" fill="#555" font-style="italic">CRUD de Cliente</text>
+<rect x="298" y="462" width="634" height="320" rx="8" fill="none" stroke="#9a9a9a" stroke-dasharray="5,4"/>
+<text x="310" y="482" font-size="13" fill="#555" font-style="italic">CRUD de Produto</text>
+<rect x="298" y="828" width="634" height="320" rx="8" fill="none" stroke="#9a9a9a" stroke-dasharray="5,4"/>
+<text x="310" y="848" font-size="13" fill="#555" font-style="italic">CRUD de Pedido</text>
+<line x1="127" y1="606.0" x2="365" y2="150" stroke="#000" stroke-width="1.1"/>
+<line x1="127" y1="606.0" x2="365" y2="208" stroke="#000" stroke-width="1.1"/>
+<line x1="127" y1="606.0" x2="365" y2="266" stroke="#000" stroke-width="1.1"/>
+<line x1="127" y1="606.0" x2="365" y2="324" stroke="#000" stroke-width="1.1"/>
+<line x1="127" y1="606.0" x2="365" y2="382" stroke="#000" stroke-width="1.1"/>
+<line x1="127" y1="606.0" x2="365" y2="516" stroke="#000" stroke-width="1.1"/>
+<line x1="127" y1="606.0" x2="365" y2="574" stroke="#000" stroke-width="1.1"/>
+<line x1="127" y1="606.0" x2="365" y2="632" stroke="#000" stroke-width="1.1"/>
+<line x1="127" y1="606.0" x2="365" y2="690" stroke="#000" stroke-width="1.1"/>
+<line x1="127" y1="606.0" x2="365" y2="748" stroke="#000" stroke-width="1.1"/>
+<line x1="127" y1="606.0" x2="365" y2="882" stroke="#000" stroke-width="1.1"/>
+<line x1="127" y1="606.0" x2="365" y2="940" stroke="#000" stroke-width="1.1"/>
+<line x1="127" y1="606.0" x2="365" y2="998" stroke="#000" stroke-width="1.1"/>
+<line x1="127" y1="606.0" x2="365" y2="1056" stroke="#000" stroke-width="1.1"/>
+<line x1="127" y1="606.0" x2="365" y2="1114" stroke="#000" stroke-width="1.1"/>
+<circle cx="105" cy="564.0" r="16" fill="#fff" stroke="#000" stroke-width="2"/>
+<line x1="105" y1="580.0" x2="105" y2="630.0" stroke="#000" stroke-width="2"/>
+<line x1="79" y1="596.0" x2="131" y2="596.0" stroke="#000" stroke-width="2"/>
+<line x1="105" y1="630.0" x2="83" y2="666.0" stroke="#000" stroke-width="2"/>
+<line x1="105" y1="630.0" x2="127" y2="666.0" stroke="#000" stroke-width="2"/>
+<text x="105" y="690.0" text-anchor="middle" font-size="16" font-weight="bold">Usuário da API</text>
+<ellipse cx="500" cy="150" rx="135" ry="24" fill="#fff8e1" stroke="#000" stroke-width="1.4"/>
+<text x="500" y="155" text-anchor="middle" font-size="14.5">Cadastrar Cliente</text>
+<ellipse cx="500" cy="208" rx="135" ry="24" fill="#fff8e1" stroke="#000" stroke-width="1.4"/>
+<text x="500" y="213" text-anchor="middle" font-size="14.5">Listar Clientes</text>
+<ellipse cx="500" cy="266" rx="135" ry="24" fill="#fff8e1" stroke="#000" stroke-width="1.4"/>
+<text x="500" y="271" text-anchor="middle" font-size="14.5">Consultar Cliente por ID</text>
+<ellipse cx="500" cy="324" rx="135" ry="24" fill="#fff8e1" stroke="#000" stroke-width="1.4"/>
+<text x="500" y="329" text-anchor="middle" font-size="14.5">Atualizar Cliente</text>
+<ellipse cx="500" cy="382" rx="135" ry="24" fill="#fff8e1" stroke="#000" stroke-width="1.4"/>
+<text x="500" y="387" text-anchor="middle" font-size="14.5">Excluir Cliente</text>
+<ellipse cx="500" cy="516" rx="135" ry="24" fill="#fff8e1" stroke="#000" stroke-width="1.4"/>
+<text x="500" y="521" text-anchor="middle" font-size="14.5">Cadastrar Produto</text>
+<ellipse cx="500" cy="574" rx="135" ry="24" fill="#fff8e1" stroke="#000" stroke-width="1.4"/>
+<text x="500" y="579" text-anchor="middle" font-size="14.5">Listar Produtos</text>
+<ellipse cx="500" cy="632" rx="135" ry="24" fill="#fff8e1" stroke="#000" stroke-width="1.4"/>
+<text x="500" y="637" text-anchor="middle" font-size="14.5">Consultar Produto por ID</text>
+<ellipse cx="500" cy="690" rx="135" ry="24" fill="#fff8e1" stroke="#000" stroke-width="1.4"/>
+<text x="500" y="695" text-anchor="middle" font-size="14.5">Atualizar Produto</text>
+<ellipse cx="500" cy="748" rx="135" ry="24" fill="#fff8e1" stroke="#000" stroke-width="1.4"/>
+<text x="500" y="753" text-anchor="middle" font-size="14.5">Excluir Produto</text>
+<ellipse cx="500" cy="882" rx="135" ry="24" fill="#fff8e1" stroke="#000" stroke-width="1.4"/>
+<text x="500" y="887" text-anchor="middle" font-size="14.5">Registrar Pedido</text>
+<ellipse cx="500" cy="940" rx="135" ry="24" fill="#fff8e1" stroke="#000" stroke-width="1.4"/>
+<text x="500" y="945" text-anchor="middle" font-size="14.5">Listar Pedidos</text>
+<ellipse cx="500" cy="998" rx="135" ry="24" fill="#fff8e1" stroke="#000" stroke-width="1.4"/>
+<text x="500" y="1003" text-anchor="middle" font-size="14.5">Consultar Pedido por ID</text>
+<ellipse cx="500" cy="1056" rx="135" ry="24" fill="#fff8e1" stroke="#000" stroke-width="1.4"/>
+<text x="500" y="1061" text-anchor="middle" font-size="14.5">Atualizar Pedido</text>
+<ellipse cx="500" cy="1114" rx="135" ry="24" fill="#fff8e1" stroke="#000" stroke-width="1.4"/>
+<text x="500" y="1119" text-anchor="middle" font-size="14.5">Excluir Pedido</text>
+<ellipse cx="800" cy="969.0" rx="118" ry="30" fill="#e8f1ff" stroke="#000" stroke-width="1.4"/>
+<text x="800" y="966.0" text-anchor="middle" font-size="14">Validar existência de</text>
+<text x="800" y="984.0" text-anchor="middle" font-size="14">Cliente e Produto</text>
+<line x1="635" y1="882" x2="715.04" y2="948.0" stroke="#000" stroke-width="1.2" stroke-dasharray="7,5" marker-end="url(#arr)"/>
+<text x="723.02" y="911.0" text-anchor="middle" font-size="13">«include»</text>
+<line x1="635" y1="1056" x2="715.04" y2="990.0" stroke="#000" stroke-width="1.2" stroke-dasharray="7,5" marker-end="url(#arr)"/>
+<text x="723.02" y="1039.0" text-anchor="middle" font-size="13">«include»</text>
+</svg>

@@ -1,0 +1,183 @@
+{
+  "info": {
+    "name": "Baozi Store - API REST (UNINTER)",
+    "description": "Coleção Postman para testar a API REST Baozi Store na ordem dos prints exigidos no trabalho.\nExecute cada requisição de cima para baixo e tire os prints (o DELETE fica por último).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. POST - Criar Cliente (PauloDavi4578287)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"PauloDavi4578287\",\n  \"clienteDesde\": \"2026-11-30\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/clientes",
+          "host": ["{{baseUrl}}"],
+          "path": ["clientes"]
+        }
+      }
+    },
+    {
+      "name": "2. POST - Criar Produto (Baozi Tradicional)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Baozi Tradicional\",\n  \"preco\": 6.50,\n  \"estoque\": true\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/produtos",
+          "host": ["{{baseUrl}}"],
+          "path": ["produtos"]
+        }
+      }
+    },
+    {
+      "name": "3. POST - Criar Pedido (12 unidades)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"clienteId\": 1,\n  \"produtoId\": 1,\n  \"quantidade\": 12\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/pedidos",
+          "host": ["{{baseUrl}}"],
+          "path": ["pedidos"]
+        }
+      }
+    },
+    {
+      "name": "4. GET - Listar Clientes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/clientes",
+          "host": ["{{baseUrl}}"],
+          "path": ["clientes"]
+        }
+      }
+    },
+    {
+      "name": "5. GET - Listar Produtos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/produtos",
+          "host": ["{{baseUrl}}"],
+          "path": ["produtos"]
+        }
+      }
+    },
+    {
+      "name": "6. GET - Listar Pedidos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/pedidos",
+          "host": ["{{baseUrl}}"],
+          "path": ["pedidos"]
+        }
+      }
+    },
+    {
+      "name": "7. GET - Consultar Cliente por ID (1)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/clientes/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["clientes", "1"]
+        }
+      }
+    },
+    {
+      "name": "8. GET - Consultar Produto por ID (1)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/produtos/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["produtos", "1"]
+        }
+      }
+    },
+    {
+      "name": "9. GET - Consultar Pedido por ID (1)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/pedidos/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["pedidos", "1"]
+        }
+      }
+    },
+    {
+      "name": "10. PUT - Atualizar Pedido (Opcional)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"clienteId\": 1,\n  \"produtoId\": 1,\n  \"quantidade\": 15\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/pedidos/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["pedidos", "1"]
+        }
+      }
+    },
+    {
+      "name": "11. DELETE - Apagar Pedido (ID 1) [FAZER POR ÚLTIMO]",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/pedidos/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["pedidos", "1"]
+        }
+      }
+    }
+  ]
+}
