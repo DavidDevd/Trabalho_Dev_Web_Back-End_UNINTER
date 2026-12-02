@@ -51,3 +51,15 @@ O console web do banco H2 fica disponível em `http://localhost:8080/h2-console`
 ## Testes no Postman
 
 Importe o arquivo `postman/BaoziStore.postman_collection.json` no Postman e execute as requisições em ordem (1 a 11).
+
+## Testes automatizados
+
+O projeto inclui testes de integração (`@SpringBootTest` + `MockMvc`) cobrindo todo o fluxo CRUD e validações de erro (`400`, `404` e `409`):
+
+```bash
+# Windows
+mvnw.cmd test
+
+# Linux / macOS
+./mvnw test
+```
